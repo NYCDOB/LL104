@@ -12144,18 +12144,6 @@
 	"LATITUDE_POINT_Y": 40.83194
  },
  {
-	"Bin": 2002673,
-	"House Number": "1175",
-	"Street Name": "GRANT AVENUE",
-	"Zip": 10456,
-	"Community Board": 204,
-	"Borough Name": "Bronx",
-	"Block": 2452,
-	"Lot": 71,
-	"LONGITUDE_POINT_X": -73.91573,
-	"LATITUDE_POINT_Y": 40.83286
- },
- {
 	"Bin": 2002684,
 	"House Number": "1214",
 	"Street Name": "SHERIDAN AVENUE",
@@ -20472,6 +20460,18 @@
 	"LATITUDE_POINT_Y": 40.85653
  },
  {
+	"Bin": 2013407,
+	"House Number": "312",
+	"Street Name": "EAST 183 STREET",
+	"Zip": 10458,
+	"Community Board": 205,
+	"Borough Name": "Bronx",
+	"Block": 3145,
+	"Lot": 22,
+	"LONGITUDE_POINT_X": -73.89777,
+	"LATITUDE_POINT_Y": 40.85646
+ },
+ {
 	"Bin": 2013409,
 	"House Number": "2283",
 	"Street Name": "TIEBOUT AVENUE",
@@ -27106,6 +27106,18 @@
 	"Lot": 29,
 	"LONGITUDE_POINT_X": -73.85715,
 	"LATITUDE_POINT_Y": 40.86746
+ },
+ {
+	"Bin": 2054348,
+	"House Number": "2724",
+	"Street Name": "FISH AVENUE",
+	"Zip": 10469,
+	"Community Board": 211,
+	"Borough Name": "Bronx",
+	"Block": 4530,
+	"Lot": 14,
+	"LONGITUDE_POINT_X": -73.84688,
+	"LATITUDE_POINT_Y": 40.86603
  },
  {
 	"Bin": 2054754,
@@ -41722,6 +41734,18 @@
 	"Lot": 58,
 	"LONGITUDE_POINT_X": -73.91492,
 	"LATITUDE_POINT_Y": 40.67598
+ },
+ {
+	"Bin": 3038603,
+	"House Number": "2274",
+	"Street Name": "ATLANTIC AVENUE",
+	"Zip": 11233,
+	"Community Board": 316,
+	"Borough Name": "Brooklyn",
+	"Block": 1435,
+	"Lot": 15,
+	"LONGITUDE_POINT_X": -73.91009,
+	"LATITUDE_POINT_Y": 40.676
  },
  {
 	"Bin": 3038604,
